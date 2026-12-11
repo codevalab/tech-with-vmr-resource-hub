@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#090d1b">
+    <meta name="description" content="Free DevOps learning resources from Tech with VMR. Learn Linux, Cloud, Docker, Kubernetes and DevOps.">
+    <title>Tech with VMR — Free DevOps Learning Resources</title>
+    <link rel="stylesheet" href="assets/css/style.css">
+    <script src="assets/js/app.js" defer></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#main-content">Skip to content</a>
+    <header class="site-header">
+      <div class="shell header-inner">
+        <a class="brand" href="#" aria-label="Tech with VMR home">
+          <span class="brand-mark" aria-hidden="true">V</span>
+          <span class="brand-name">Tech with <strong>VMR</strong></span>
+        </a>
+        <nav class="top-nav" aria-label="Main navigation">
+          <a href="#resources">Resources</a>
+          <a href="#about">About</a>
+          <a href="#social">Connect</a>
+        </nav>
+        <a class="header-cta" href="#resources">Explore library <span aria-hidden="true">↗</span></a>
+      </div>
+    </header>
+
+    <main id="main-content">
+      <section class="hero">
+        <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+        <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+        <div class="shell hero-content">
+          <div class="eyebrow"><span class="status-dot"></span> YOUR NEXT SKILL STARTS HERE</div>
+          <h1>Free DevOps<br><span>Learning Resources</span></h1>
+          <p class="hero-copy">Learn Linux, Cloud, Docker, Kubernetes and DevOps.<br class="desktop-break"> Practical resources for every step of your journey.</p>
+          <form class="search-form" id="search-form" role="search">
+            <label class="sr-only" for="search-input">Search resources</label>
+            <span class="search-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none"><circle cx="10.8" cy="10.8" r="6.8"></circle><path d="m16 16 4.5 4.5"></path></svg>
+            </span>
+            <input id="search-input" type="search" placeholder="Search resources, tools, topics..." autocomplete="off">
+            <button type="submit">Search <span aria-hidden="true">↗</span></button>
+          </form>
+          <div class="hero-note"><span aria-hidden="true">✦</span> Curated for beginners and aspiring DevOps engineers</div>
+        </div>
+        <div class="hero-orbit orbit-one" aria-hidden="true"></div>
+        <div class="hero-orbit orbit-two" aria-hidden="true"></div>
+      </section>
+
+      <section class="category-section shell" aria-labelledby="category-title">
+        <div class="section-kicker">FIND YOUR FOCUS</div>
+        <div class="category-heading-row">
+          <div>
+            <h2 id="category-title">Explore by category</h2>
+            <p>Pick a topic and start learning at your own pace.</p>
+          </div>
+          <button class="text-button category-clear" id="clear-category" type="button">View all <span aria-hidden="true">→</span></button>
+        </div>
+        <nav class="category-list" id="category-list" aria-label="Filter by category"></nav>
+      </section>
+
+      <section class="latest-section shell" aria-labelledby="latest-title">
+        <div class="section-heading">
+          <div>
+            <div class="section-kicker">FRESH FROM THE LIBRARY</div>
+            <h2 id="latest-title">Latest resources <span class="heading-spark" aria-hidden="true">✦</span></h2>
+            <p>Newly added materials to keep your learning moving.</p>
+          </div>
+          <a class="text-button" href="#resources">Browse all resources <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="resource-grid latest-grid" id="latest-grid" aria-live="polite"></div>
+        <p class="empty-state" id="latest-empty" hidden>No resources yet. Check back soon for new learning materials.</p>
+      </section>
+
+      <section class="resources-section" id="resources" aria-labelledby="resources-title">
+        <div class="shell">
+          <div class="section-heading resources-heading">
+            <div>
+              <div class="section-kicker">THE COMPLETE COLLECTION</div>
+              <h2 id="resources-title">All resources</h2>
+              <p>Free, practical materials. Ready when you are.</p>
+            </div>
+            <div class="resource-total"><span id="resource-count">0</span> <span id="resource-count-label">resources</span></div>
+          </div>
+          <div class="filter-bar" aria-label="Resource filters">
+            <label class="filter-select-label" for="type-filter">
+              <span class="filter-label">FILE TYPE</span>
+              <select id="type-filter">
+                <option value="">All file types</option>
+              </select>
+            </label>
+            <div class="active-filter" id="active-filter" aria-live="polite"></div>
+            <button class="clear-filters" id="clear-filters" type="button">Clear filters <span aria-hidden="true">×</span></button>
+          </div>
+          <div class="resource-grid all-grid" id="resource-grid" aria-live="polite"></div>
+          <div class="empty-state resource-empty" id="resource-empty" hidden>
+            <span class="empty-icon" aria-hidden="true">⌕</span>
+            <h3 id="empty-title">No resources found</h3>
+            <p id="empty-copy">Try adjusting your search or filters.</p>
+            <button class="text-button" id="empty-clear" type="button">Clear filters <span aria-hidden="true">→</span></button>
+          </div>
+          <p class="load-error" id="load-error" role="alert" hidden>Resources could not be loaded right now. Please refresh the page or try again later.</p>
+        </div>
+      </section>
+
+      <section class="about-section shell" id="about" aria-labelledby="about-title">
+        <div class="about-card">
+          <div class="about-decoration" aria-hidden="true"><span></span><span></span><span></span></div>
+          <div class="about-copy">
+            <div class="section-kicker">BUILT FOR YOUR JOURNEY</div>
+            <h2 id="about-title">Learn. Build.<br><span>Grow with VMR.</span></h2>
+            <p>Tech with VMR shares educational content for beginners and aspiring DevOps engineers. Find clear, practical resources to help you build real skills and move confidently into your next opportunity.</p>
+            <a class="primary-link" href="#social">Get to know us <span aria-hidden="true">↗</span></a>
+          </div>
+          <div class="about-stat">
+            <span class="stat-symbol" aria-hidden="true">⌘</span>
+            <strong>One step<br>at a time.</strong>
+            <span>Learn at your own pace</span>
+          </div>
+        </div>
+      </section>
+
+      <section class="social-section shell" id="social" aria-labelledby="social-title">
+        <div class="social-copy">
+          <div class="section-kicker">LET'S LEARN TOGETHER</div>
+          <h2 id="social-title">Follow the journey</h2>
+          <p>More tutorials, tips and learning inspiration from Tech with VMR.</p>
+        </div>
+        <div class="social-links">
+          <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer"><span class="social-icon youtube" aria-hidden="true">▶</span><span>YouTube</span><span class="social-arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer"><span class="social-icon instagram" aria-hidden="true">◎</span><span>Instagram</span><span class="social-arrow" aria-hidden="true">↗</span></a>
+          <a href="https://www.facebook.com/" target="_blank" rel="noopener noreferrer"><span class="social-icon facebook" aria-hidden="true">f</span><span>Facebook</span><span class="social-arrow" aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="shell footer-inner">
+        <a class="brand footer-brand" href="#" aria-label="Tech with VMR home"><span class="brand-mark" aria-hidden="true">V</span><span class="brand-name">Tech with <strong>VMR</strong></span></a>
+        <p>Made for curious minds and future builders.</p>
+        <span class="copyright">© <span id="current-year"></span> Tech with VMR</span>
+      </div>
+    </footer>
+  </body>
+</html>
