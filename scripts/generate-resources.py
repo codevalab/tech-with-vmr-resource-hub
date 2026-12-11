@@ -12,6 +12,7 @@ from pathlib import Path
 from urllib.parse import quote
 
 
+
 SUPPORTED_EXTENSIONS = {
     ".pdf",
     ".zip",
@@ -22,6 +23,12 @@ SUPPORTED_EXTENSIONS = {
     ".json",
     ".sh",
     ".bash",
+    ".png",
+    ".jpg",
+    ".jpeg",
+    ".webp",
+    ".gif",
+    ".svg",
 }
 
 
